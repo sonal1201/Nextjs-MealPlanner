@@ -9,4 +9,10 @@
  * 🟢 You can import this file directly.
  */
 export type * from './models/User'
+export type * from './models/Food'
+export type * from './models/Category'
+export type * from './models/ServingUnit'
+export type * from './models/FoodServingUnit'
+export type * from './models/Meal'
+export type * from './models/MealFood'
 export type * from './commonInputTypes'

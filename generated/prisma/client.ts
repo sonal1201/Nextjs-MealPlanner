@@ -49,3 +49,33 @@ path.join(process.cwd(), "generated/prisma/query_engine-windows.dll.node")
  * 
  */
 export type User = Prisma.UserModel
+/**
+ * Model Food
+ * 
+ */
+export type Food = Prisma.FoodModel
+/**
+ * Model Category
+ * 
+ */
+export type Category = Prisma.CategoryModel
+/**
+ * Model ServingUnit
+ * 
+ */
+export type ServingUnit = Prisma.ServingUnitModel
+/**
+ * Model FoodServingUnit
+ * 
+ */
+export type FoodServingUnit = Prisma.FoodServingUnitModel
+/**
+ * Model Meal
+ * 
+ */
+export type Meal = Prisma.MealModel
+/**
+ * Model MealFood
+ * 
+ */
+export type MealFood = Prisma.MealFoodModel

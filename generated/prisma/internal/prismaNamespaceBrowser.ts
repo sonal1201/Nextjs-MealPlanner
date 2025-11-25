@@ -49,7 +49,13 @@ export const AnyNull = runtime.objectEnumValues.instances.AnyNull
 
 
 export const ModelName = {
-  User: 'User'
+  User: 'User',
+  Food: 'Food',
+  Category: 'Category',
+  ServingUnit: 'ServingUnit',
+  FoodServingUnit: 'FoodServingUnit',
+  Meal: 'Meal',
+  MealFood: 'MealFood'
 } as const
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName]
@@ -72,10 +78,87 @@ export const UserScalarFieldEnum = {
   id: 'id',
   name: 'name',
   email: 'email',
-  password: 'password'
+  password: 'password',
+  role: 'role',
+  createdAt: 'createdAt',
+  updateAt: 'updateAt'
 } as const
 
 export type UserScalarFieldEnum = (typeof UserScalarFieldEnum)[keyof typeof UserScalarFieldEnum]
+
+
+export const FoodScalarFieldEnum = {
+  id: 'id',
+  name: 'name',
+  calories: 'calories',
+  protein: 'protein',
+  fat: 'fat',
+  carbohydrate: 'carbohydrate',
+  fiber: 'fiber',
+  suger: 'suger',
+  categoryId: 'categoryId',
+  mealId: 'mealId',
+  createdAt: 'createdAt',
+  updateAt: 'updateAt'
+} as const
+
+export type FoodScalarFieldEnum = (typeof FoodScalarFieldEnum)[keyof typeof FoodScalarFieldEnum]
+
+
+export const CategoryScalarFieldEnum = {
+  id: 'id',
+  name: 'name',
+  createdAt: 'createdAt',
+  updateAt: 'updateAt'
+} as const
+
+export type CategoryScalarFieldEnum = (typeof CategoryScalarFieldEnum)[keyof typeof CategoryScalarFieldEnum]
+
+
+export const ServingUnitScalarFieldEnum = {
+  id: 'id',
+  name: 'name',
+  createdAt: 'createdAt',
+  updateAt: 'updateAt'
+} as const
+
+export type ServingUnitScalarFieldEnum = (typeof ServingUnitScalarFieldEnum)[keyof typeof ServingUnitScalarFieldEnum]
+
+
+export const FoodServingUnitScalarFieldEnum = {
+  id: 'id',
+  foodId: 'foodId',
+  servingUnitId: 'servingUnitId',
+  gram: 'gram',
+  createdAt: 'createdAt',
+  updateAt: 'updateAt'
+} as const
+
+export type FoodServingUnitScalarFieldEnum = (typeof FoodServingUnitScalarFieldEnum)[keyof typeof FoodServingUnitScalarFieldEnum]
+
+
+export const MealScalarFieldEnum = {
+  id: 'id',
+  dateTime: 'dateTime',
+  userId: 'userId',
+  createdAt: 'createdAt',
+  updateAt: 'updateAt'
+} as const
+
+export type MealScalarFieldEnum = (typeof MealScalarFieldEnum)[keyof typeof MealScalarFieldEnum]
+
+
+export const MealFoodScalarFieldEnum = {
+  idid: 'idid',
+  amount: 'amount',
+  createdAt: 'createdAt',
+  updateAt: 'updateAt',
+  foodId: 'foodId',
+  mealId: 'mealId',
+  servingUnitId: 'servingUnitId'
+} as const
+
+export type MealFoodScalarFieldEnum = (typeof MealFoodScalarFieldEnum)[keyof typeof MealFoodScalarFieldEnum]
 
 
 export const SortOrder = {
@@ -92,4 +175,12 @@ export const QueryMode = {
 } as const
 
 export type QueryMode = (typeof QueryMode)[keyof typeof QueryMode]
+
+
+export const NullsOrder = {
+  first: 'first',
+  last: 'last'
+} as const
+
+export type NullsOrder = (typeof NullsOrder)[keyof typeof NullsOrder]
 
